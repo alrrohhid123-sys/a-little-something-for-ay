@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Something for Ay 🌼</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+:root {
+  --cream:#fffaf0;
+  --yellow:#f3d77b;
+  --pink:#f3d9d5;
+  --green:#879b79;
+  --ink:#514b3f;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--cream);color:var(--ink);
+  font-family:'DM Sans',sans-serif;overflow-x:hidden;
+}
+button{font:inherit;cursor:pointer}
+.page{
+  min-height:100vh;display:none;position:relative;
+  padding:65px 22px 55px;align-items:center;
+  justify-content:center;text-align:center;overflow:hidden;
+}
+.page.active{display:flex;animation:appear .7s ease}
+.inner{width:min(100%,600px);position:relative;z-index:2}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+h1,h2{font-family:'Playfair Display',serif;font-weight:500}
+h1{font-size:clamp(42px,9vw,75px);line-height:1.08;margin:18px 0}
+h2{font-size:clamp(30px,7vw,45px);margin:15px 0}
+p{line-height:1.85;font-size:15px}
+.eyebrow{letter-spacing:3px;text-transform:uppercase;font-size:10px;color:#9b895e}
+.daisy{font-size:45px;display:inline-block;animation:sway 3s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(12deg) scale(1.1)}}
+.btn{
+  background:var(--ink);color:white;border:0;border-radius:40px;
+  padding:15px 25px;margin:14px 5px;transition:.25s;
+  box-shadow:0 8px 20px #514b3f20;
+}
+.btn:hover{transform:translateY(-3px);background:#76694f}
+.btn.light{background:white;color:var(--ink);border:1px solid #e8ddc7}
+.small{font-size:12px;color:#958b7a}
+.decor{position:absolute;opacity:.3;font-size:35px;pointer-events:none}
+.d1{top:12%;left:8%}.d2{bottom:14%;right:8%}
+.d3{top:20%;right:10%}.d4{bottom:15%;left:10%}
+.card{
+  background:#fffdf8;border:1px solid #eee4d1;border-radius:22px;
+  padding:28px 24px;box-shadow:0 15px 45px #71634b12;
+}
+.envelope{
+  width:190px;height:130px;margin:35px auto;position:relative;
+  background:#e9c96f;border-radius:8px;cursor:pointer;
+  box-shadow:0 12px 25px #6b5c321c;
+}
+.envelope:before{
+  content:"";position:absolute;inset:0;
+  background:#f5df9e;clip-path:polygon(0 0,100% 0,50% 65%);
+  transition:.5s;transform-origin:top;
+}
+.envelope.open:before{transform:rotateX(180deg)}
+.envelope span{position:absolute;top:45%;left:0;right:0;font-size:30px}
+.polaroid{
+  background:white;padding:13px 13px 48px;
+  width:min(270px,80%);margin:30px auto 22px;
+  box-shadow:0 12px 35px #574d3925;transform:rotate(-3deg);
+}
+.polaroid img{
+  display:block;width:100%;height:230px;object-fit:cover;
+  background:#eee8dc;color:#847b6b;
+}
+.polaroid p{font-family:'Playfair Display',serif;margin:12px 0 0}
+.fact{
+  padding:15px;text-align:left;border-bottom:1px solid #eee6d8;
+  font-size:14px;
+}
+.fact:last-child{border:0}
+.fact b{color:#9c7e39}
+.letter{text-align:left;white-space:normal}
+.letter p{margin:13px 0}
+.footer{font-size:11px;color:#a69b88;margin-top:30px}
+.daisy-fall{
+  position:fixed;top:-30px;z-index:5;pointer-events:none;
+  animation:fall linear forwards;
+}
+@keyframes fall{to{transform:translateY(110vh) rotate(300deg);opacity:0}}
+.progress{
+  position:fixed;bottom:0;left:0;height:3px;
+  background:#d7b957;width:0;z-index:9;transition:width .5s;
+}
+@media(max-width:480px){
+  .page{padding:55px 20px 45px}
+  .card{padding:23px 18px}
+}
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<section class="page active" id="p0">
+  <span class="decor d1">🌼</span><span class="decor d2">✿</span>
+  <span class="decor d3">🌼</span><span class="decor d4">✿</span>
+  <div class="inner">
+    <div class="daisy">🌼</div>
+    <p class="eyebrow">A tiny little surprise</p>
+    <h1>A Little<br><i>Something</i><br>for Ay.</h1>
+    <p>Hey, Ay! There's something waiting for you.</p>
+    <button class="btn" onclick="go(1)">Open your surprise ↗</button>
+    <p class="small">Made with a little thought and lots of good wishes.</p>
+  </div>
+</section>
+
+<section class="page" id="p1">
+  <div class="inner">
+    <p class="eyebrow">A gift, just for you</p>
+    <h2>Before anything else...</h2>
+    <p>Katanya ada hadiah kecil yang menunggu untuk dibuka.<br>Jadi, coba buka dulu, Ay. Jangan takut, bukan tagihan kok. WKWK.</p>
+    <div class="envelope" id="env" onclick="openEnvelope()"><span>💌</span></div>
+    <p class="small" id="envtext">Sentuh amplopnya untuk membuka.</p>
+    <button class="btn" id="next1" style="display:none" onclick="go(2)">Lanjutkan →</button>
+  </div>
+</section>
+
+<section class="page" id="p2">
+  <span class="decor d1">✿</span><span class="decor d2">🌼</span>
+  <div class="inner">
+    <div class="daisy">🎂</div>
+    <p class="eyebrow">A very special day</p>
+    <h1>Happy<br>19th Birthday!</h1>
+    <h2>Ay, Aisy Salma Naila.</h2>
+    <p>14 February</p>
+    <div class="card">
+      Semoga hari ini dipenuhi hal-hal baik, tawa yang panjang,
+      makanan enak, dan tentu saja... makanan pedas yang levelnya
+      tidak main-main. 🌶️
+    </div>
+    <button class="btn" onclick="go(3)">Ada lagi? →</button>
+  </div>
+</section>
+
+<section class="page" id="p3">
+  <div class="inner">
+    <p class="eyebrow">A few little things</p>
+    <h2>Things that make you, you.</h2>
+    <div class="card">
+      <div class="fact">🌼 <b>Daisy lover</b><br>Karena ternyata ada bunga yang punya tempat spesial.</div>
+      <div class="fact">😂 <b>The cheerful one</b><br>Semoga sisi ceria dan humorismu selalu terjaga.</div>
+      <div class="fact">🌶️ <b>Spicy food enthusiast</b><br>Semoga hidupmu pedasnya cuma dari makanan, bukan masalah.</div>
+      <div class="fact">✨ <b>One of a kind</b><br>Punya caramu sendiri untuk membuat suasana lebih hidup.</div>
+    </div>
+    <button class="btn" onclick="go(4)">Lihat kenangan →</button>
+  </div>
+</section>
+
+<section class="page" id="p4">
+  <div class="inner">
+    <p class="eyebrow">A little memory</p>
+    <h2>Captured moment.</h2>
+    <p>Katanya foto itu menyimpan cerita. Yang satu ini sepertinya juga menyimpan sedikit komedi. WKWK.</p>
+    <div class="polaroid">
+      <img src="aisy-photo.jpg" alt="Foto Aisy" onerror="this.alt='Foto Aisy akan ditambahkan di sini';this.style.background='#eee8dc'">
+      <p>Certified iconic moment ✿</p>
+    </div>
+    <p class="small">Satu foto, sejuta alasan untuk tersenyum.</p>
+    <button class="btn" onclick="go(5)">Pesan terakhir →</button>
+  </div>
+</section>
+
+<section class="page" id="p5">
+  <div class="inner">
+    <div class="daisy">🌼</div>
+    <p class="eyebrow">One last thing</p>
+    <h2>A little wish for you.</h2>
+    <div class="card letter">
+      <p>Hey, Ay!</p>
+      <p>Selamat bertambah usia yang ke-19.</p>
+      <p>Semoga di umur yang baru ini, kamu semakin banyak menemukan alasan untuk bahagia. Semoga segala hal yang sedang kamu perjuangkan perlahan menemukan jalannya.</p>
+      <p>Jangan kehilangan sisi ceria dan lucumu. Tetap jadi dirimu sendiri, tetap berani mencoba hal baru, dan jangan lupa menikmati hal-hal kecil yang sering terlewat.</p>
+      <p>Kalau suatu hari ada hari yang terasa berat, semoga selalu ada sesuatu yang bisa membuatmu tersenyum lagi.</p>
+      <p>Dan semoga stok makanan pedasmu tidak pernah habis. Itu juga penting. WKWK.</p>
+      <p>Once again, happy birthday, Ay. I hope this year treats you kindly. 🌼</p>
+    </div>
+    <p class="footer">A little something, made especially for you.</p>
+    <button class="btn light" onclick="go(0)">Lihat lagi ↺</button>
+  </div>
+</section>
+
+<script>
+let current=0;
+function go(n){
+  document.getElementById('p'+current).classList.remove('active');
+  current=n;
+  document.getElementById('p'+current).classList.add('active');
+  document.getElementById('progress').style.width=(n/5*100)+'%';
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(n===2) petals();
+}
+function openEnvelope(){
+  document.getElementById('env').classList.add('open');
+  document.getElementById('envtext').textContent='Sebuah ucapan kecil khusus untukmu. 💛';
+  document.getElementById('next1').style.display='inline-block';
+}
+function petals(){
+  for(let i=0;i<12;i++){
+    let p=document.createElement('span');
+    p.className='daisy-fall';
+    p.textContent=['🌼','✿','🌸'][Math.floor(Math.random()*3)];
+    p.style.left=Math.random()*100+'vw';
+    p.style.animationDuration=(4+Math.random()*4)+'s';
+    p.style.fontSize=(14+Math.random()*15)+'px';
+    document.body.appendChild(p);
+    setTimeout(()=>p.remove(),8500);
+  }
+}
+</script>
+</body>
+</html>
