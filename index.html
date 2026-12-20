@@ -217,5 +217,27 @@ function petals(){
   }
 }
 </script>
+  <audio id="background-music" loop>
+  <source src="musik-ay.mp3" type="audio/mpeg">
+</audio>
+
+<button id="music-button" onclick="toggleMusic()">
+  🎵 Putar Musik
+</button>
+
+<script>
+  const music = document.getElementById("background-music");
+  const musicButton = document.getElementById("music-button");
+
+  function toggleMusic() {
+    if (music.paused) {
+      music.play();
+      musicButton.innerHTML = "⏸ Jeda Musik";
+    } else {
+      music.pause();
+      musicButton.innerHTML = "🎵 Putar Musik";
+    }
+  }
+</script>
 </body>
 </html>
