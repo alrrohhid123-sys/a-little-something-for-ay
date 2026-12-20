@@ -160,8 +160,57 @@ p{line-height:1.85;font-size:15px}
   100% {
     opacity: 0;
   }
+/* PREMIUM PIN KEYPAD */
+.pin-display {
+  width: 220px;
+  margin: 25px auto;
+  padding: 16px;
+  border: 1.5px solid #e8d9a9;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.75);
+  color: #8b7540;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: 12px;
+  text-align: center;
+  box-shadow: 0 5px 18px rgba(139,117,64,0.08);
 }
 
+.pin-pad {
+  display: grid;
+  grid-template-columns: repeat(3, 68px);
+  gap: 13px;
+  justify-content: center;
+  margin: 25px auto;
+}
+
+.pin-pad button {
+  width: 68px;
+  height: 62px;
+  border: 1px solid #eadfbd;
+  border-radius: 18px;
+  background: #fffdf7;
+  color: #806b39;
+  font-size: 21px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(120,100,50,0.07);
+  transition: all 0.2s ease;
+}
+
+.pin-pad button:hover {
+  background: #f8f0d9;
+  transform: translateY(-2px);
+}
+
+.pin-pad button:active {
+  transform: scale(0.93);
+}
+
+.pin-pad button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
 </style>
 </head>
 <body>
