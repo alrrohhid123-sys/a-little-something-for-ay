@@ -110,7 +110,7 @@ p{line-height:1.85;font-size:15px}
     <p class="eyebrow">A tiny little surprise</p>
     <h1>A Little<br><i>Something</i><br>for Ay.</h1>
     <p>Hey, Ay! There's something waiting for you.</p>
-    <button class="btn" onclick="go(1)">Open your surprise ↗</button>
+    <button class="btn" onclick="go(1); document.getElementById('background-music').play()">Open your surprise ↗</button>
     <p class="small">Made with a little thought and lots of good wishes.</p>
   </div>
 </section>
@@ -217,27 +217,10 @@ function petals(){
   }
 }
 </script>
-  <audio id="background-music" loop>
+
+<audio id="background-music" loop>
   <source src="musik-ay.mp3" type="audio/mpeg">
 </audio>
 
-<button id="music-button" onclick="toggleMusic()">
-  🎵 Putar Musik
-</button>
-
-<script>
-  const music = document.getElementById("background-music");
-  const musicButton = document.getElementById("music-button");
-
-  function toggleMusic() {
-    if (music.paused) {
-      music.play();
-      musicButton.innerHTML = "⏸ Jeda Musik";
-    } else {
-      music.pause();
-      musicButton.innerHTML = "🎵 Putar Musik";
-    }
-  }
-</script>
 </body>
 </html>
