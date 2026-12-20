@@ -109,36 +109,56 @@ p{line-height:1.85;font-size:15px}
   text-align: center;
   animation: surpriseFade 3s ease forwards;
 }
+.flower-garden {
+  position: relative;
+  width: 280px;
+  height: 230px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 
-.bloom-bouquet {
-  font-size: 100px;
+.flower {
+  position: absolute;
+  font-size: 55px;
+  opacity: 0;
   transform: scale(0);
-  animation: bouquetBloom 1.5s ease-out forwards;
+  animation: flowerBloom 1s ease-out forwards,
+             flowerSway 2s ease-in-out infinite alternate;
+}
+
+.f1 { left: 105px; top: 65px; animation-delay: 0s, 1s; }
+.f2 { left: 35px; top: 80px; animation-delay: .2s, 1.2s; }
+.f3 { right: 35px; top: 80px; animation-delay: .3s, 1.3s; }
+.f4 { left: 70px; top: 15px; animation-delay: .4s, 1.4s; }
+.f5 { right: 70px; top: 15px; animation-delay: .5s, 1.5s; }
+.f6 { left: 10px; top: 145px; animation-delay: .6s, 1.6s; }
+.f7 { right: 10px; top: 145px; animation-delay: .7s, 1.7s; }
+.f8 { left: 105px; top: 155px; animation-delay: .8s, 1.8s; }
+.f9 { right: 105px; top: 155px; animation-delay: .9s, 1.9s; }
+
+@keyframes flowerBloom {
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes flowerSway {
+  from { rotate: -8deg; }
+  to { rotate: 8deg; }
 }
 
 .daisy-surprise p {
   color: #8b7540;
-  font-size: 15px;
-  opacity: 0;
-  animation: textBloom 1s ease 1s forwards;
-}
-
-@keyframes bouquetBloom {
-  0% {
-    transform: scale(0) rotate(-20deg);
-  }
-  70% {
-    transform: scale(1.2) rotate(8deg);
-  }
-  100% {
-    transform: scale(1) rotate(0);
-  }
+  font-size: 17px;
+  font-weight: 600;
+  animation: textBloom 1s ease 1s both;
 }
 
 @keyframes textBloom {
-  to {
-    opacity: 1;
-  }
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 @keyframes surpriseFade {
@@ -194,10 +214,20 @@ p{line-height:1.85;font-size:15px}
        </p>
   </div>
 
-  <div id="daisy-surprise" class="daisy-surprise" style="display:none">
-    <div class="bloom-bouquet">💐</div>
-    <p>A little bloom for you 🌼</p>
+ <div id="daisy-surprise" class="daisy-surprise" style="display:none">
+  <div class="flower-garden">
+    <span class="flower f1">🌼</span>
+    <span class="flower f2">🌸</span>
+    <span class="flower f3">🌼</span>
+    <span class="flower f4">🌷</span>
+    <span class="flower f5">🌼</span>
+    <span class="flower f6">🌸</span>
+    <span class="flower f7">🌼</span>
+    <span class="flower f8">🌷</span>
+    <span class="flower f9">🌸</span>
   </div>
+  <p>A little bloom for you 🌼</p>
+</div>
 </section>
 
 
