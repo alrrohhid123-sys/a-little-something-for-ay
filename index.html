@@ -1,10 +1,11 @@
-
+```html
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A Little Something for Ay 🌼</title>
+<title>A Little Something for Aisy Salma Nailah 🌼</title>
+
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
 
@@ -15,210 +16,673 @@
   --green:#879b79;
   --ink:#514b3f;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
-  margin:0;background:var(--cream);color:var(--ink);
-  font-family:'DM Sans',sans-serif;overflow-x:hidden;
+
+* {box-sizing:border-box}
+html {scroll-behavior:smooth}
+
+body {
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font-family:'DM Sans',sans-serif;
+  overflow-x:hidden;
 }
-button{font:inherit;cursor:pointer}
-.page{
-  min-height:100vh;display:none;position:relative;
-  padding:65px 22px 55px;align-items:center;
-  justify-content:center;text-align:center;overflow:hidden;
+
+button {font:inherit;cursor:pointer}
+
+.page {
+  min-height:100vh;
+  display:none;
+  position:relative;
+  padding:65px 22px 55px;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  overflow:hidden;
 }
-.page.active{display:flex;animation:appear .7s ease}
-.inner{width:min(100%,600px);position:relative;z-index:2}
-@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-h1,h2{font-family:'Playfair Display',serif;font-weight:500}
-h1{font-size:clamp(42px,9vw,75px);line-height:1.08;margin:18px 0}
-h2{font-size:clamp(30px,7vw,45px);margin:15px 0}
-p{line-height:1.85;font-size:15px}
-.eyebrow{letter-spacing:3px;text-transform:uppercase;font-size:10px;color:#9b895e}
-.daisy{font-size:45px;display:inline-block;animation:sway 3s ease-in-out infinite}
-@keyframes sway{50%{transform:rotate(12deg) scale(1.1)}}
-.btn{
-  background:var(--ink);color:white;border:0;border-radius:40px;
-  padding:15px 25px;margin:14px 5px;transition:.25s;
+
+.page.active {
+  display:flex;
+  animation:appear .7s ease;
+}
+
+.inner {
+  width:min(100%,600px);
+  position:relative;
+  z-index:2;
+}
+
+@keyframes appear {
+  from {opacity:0;transform:translateY(12px)}
+  to {opacity:1;transform:none}
+}
+
+h1,h2 {
+  font-family:'Playfair Display',serif;
+  font-weight:500;
+}
+
+h1 {
+  font-size:clamp(42px,9vw,75px);
+  line-height:1.08;
+  margin:18px 0;
+}
+
+h2 {
+  font-size:clamp(30px,7vw,45px);
+  margin:15px 0;
+}
+
+p {line-height:1.85;font-size:15px}
+
+.eyebrow {
+  letter-spacing:3px;
+  text-transform:uppercase;
+  font-size:10px;
+  color:#9b895e;
+}
+
+.daisy {
+  font-size:45px;
+  display:inline-block;
+  animation:sway 3s ease-in-out infinite;
+}
+
+@keyframes sway {
+  50% {transform:rotate(12deg) scale(1.1)}
+}
+
+.btn {
+  background:var(--ink);
+  color:white;
+  border:0;
+  border-radius:40px;
+  padding:15px 25px;
+  margin:14px 5px;
+  transition:.25s;
   box-shadow:0 8px 20px #514b3f20;
 }
-.btn:hover{transform:translateY(-3px);background:#76694f}
-.btn.light{background:white;color:var(--ink);border:1px solid #e8ddc7}
-.small{font-size:12px;color:#958b7a}
-.decor{position:absolute;opacity:.3;font-size:35px;pointer-events:none}
-.d1{top:12%;left:8%}.d2{bottom:14%;right:8%}
-.d3{top:20%;right:10%}.d4{bottom:15%;left:10%}
-.card{
-  background:#fffdf8;border:1px solid #eee4d1;border-radius:22px;
-  padding:28px 24px;box-shadow:0 15px 45px #71634b12;
+
+.btn:hover {
+  transform:translateY(-3px);
+  background:#76694f;
 }
-.envelope{
-  width:190px;height:130px;margin:35px auto;position:relative;
-  background:#e9c96f;border-radius:8px;cursor:pointer;
+
+.btn.light {
+  background:white;
+  color:var(--ink);
+  border:1px solid #e8ddc7;
+}
+
+.small {font-size:12px;color:#958b7a}
+
+.decor {
+  position:absolute;
+  opacity:.3;
+  font-size:35px;
+  pointer-events:none;
+}
+
+.d1 {top:12%;left:8%}
+.d2 {bottom:14%;right:8%}
+.d3 {top:20%;right:10%}
+.d4 {bottom:15%;left:10%}
+
+.card {
+  background:#fffdf8;
+  border:1px solid #eee4d1;
+  border-radius:22px;
+  padding:28px 24px;
+  box-shadow:0 15px 45px #71634b12;
+}
+
+.envelope {
+  width:190px;
+  height:130px;
+  margin:35px auto;
+  position:relative;
+  background:#e9c96f;
+  border-radius:8px;
+  cursor:pointer;
   box-shadow:0 12px 25px #6b5c321c;
 }
-.envelope:before{
-  content:"";position:absolute;inset:0;
-  background:#f5df9e;clip-path:polygon(0 0,100% 0,50% 65%);
-  transition:.5s;transform-origin:top;
+
+.envelope:before {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:#f5df9e;
+  clip-path:polygon(0 0,100% 0,50% 65%);
+  transition:.5s;
+  transform-origin:top;
 }
-.envelope.open:before{transform:rotateX(180deg)}
-.envelope span{position:absolute;top:45%;left:0;right:0;font-size:30px}
-.polaroid{
-  background:white;padding:13px 13px 48px;
-  width:min(270px,80%);margin:30px auto 22px;
-  box-shadow:0 12px 35px #574d3925;transform:rotate(-3deg);
+
+.envelope.open:before {transform:rotateX(180deg)}
+.envelope span {
+  position:absolute;
+  top:45%;
+  left:0;
+  right:0;
+  font-size:30px;
 }
-.polaroid img{
-  display:block;width:100%;height:230px;object-fit:cover;
-  background:#eee8dc;color:#847b6b;
+
+.polaroid {
+  background:white;
+  padding:13px 13px 48px;
+  width:min(270px,80%);
+  margin:30px auto 22px;
+  box-shadow:0 12px 35px #574d3925;
+  transform:rotate(-3deg);
 }
-.polaroid p{font-family:'Playfair Display',serif;margin:12px 0 0}
-.fact{
-  padding:15px;text-align:left;border-bottom:1px solid #eee6d8;
+
+.polaroid img {
+  display:block;
+  width:100%;
+  height:230px;
+  object-fit:cover;
+  background:#eee8dc;
+  color:#847b6b;
+}
+
+.polaroid p {
+  font-family:'Playfair Display',serif;
+  margin:12px 0 0;
+}
+
+.fact {
+  padding:15px;
+  text-align:left;
+  border-bottom:1px solid #eee6d8;
   font-size:14px;
 }
-.fact:last-child{border:0}
-.fact b{color:#9c7e39}
-.letter{text-align:left;white-space:normal}
-.letter p{margin:13px 0}
-.footer{font-size:11px;color:#a69b88;margin-top:30px}
-.daisy-fall{
-  position:fixed;top:-30px;z-index:5;pointer-events:none;
+
+.fact:last-child {border:0}
+.fact b {color:#9c7e39}
+.letter {text-align:left;white-space:normal}
+.letter p {margin:13px 0}
+.footer {font-size:11px;color:#a69b88;margin-top:30px}
+
+.daisy-fall {
+  position:fixed;
+  top:-30px;
+  z-index:5;
+  pointer-events:none;
   animation:fall linear forwards;
 }
-@keyframes fall{to{transform:translateY(110vh) rotate(300deg);opacity:0}}
-.progress{
-  position:fixed;bottom:0;left:0;height:3px;
-  background:#d7b957;width:0;z-index:9;transition:width .5s;
-}
-@media(max-width:480px){
-  .page{padding:55px 20px 45px}
-  .card{padding:23px 18px}
-}
-  
-.daisy-surprise {
-  position: fixed;
-  inset: 0;
-  z-index: 20;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  background: rgba(255, 250, 235, 0.96);
-  text-align: center;
-  animation: surpriseFade 3s ease forwards;
-}
-.flower-garden {
-  position: relative;
-  width: 360px;
-  height: 300px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: 0 auto;
-}
 
-.flower {
-  position: absolute;
-  font-size: 55px;
-  opacity: 0;
-  transform: scale(0);
-  animation: flowerBloom 1s ease-out forwards,
-             flowerSway 2s ease-in-out infinite alternate;
-}
-
-
-@keyframes flowerBloom {
+@keyframes fall {
   to {
-    opacity: 1;
-    transform: scale(1) rotate(0deg);
+    transform:translateY(110vh) rotate(300deg);
+    opacity:0;
   }
 }
 
-@keyframes flowerSway {
-  from { rotate: -8deg; }
-  to { rotate: 8deg; }
+.progress {
+  position:fixed;
+  bottom:0;
+  left:0;
+  height:3px;
+  background:#d7b957;
+  width:0;
+  z-index:30;
+  transition:width .5s;
 }
 
-.daisy-surprise p {
-  color: #8b7540;
-  font-size: 17px;
-  font-weight: 600;
-  animation: textBloom 1s ease 1s both;
+/* ==============================
+   DAISY BOUQUET SURPRISE
+============================== */
+
+.daisy-surprise {
+  position:fixed;
+  inset:0;
+  z-index:20;
+  display:none;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  background:
+    radial-gradient(ellipse at 50% 48%,#fff9df 0%,#fff6e5 48%,#f3e7cf 100%);
+  text-align:center;
 }
 
-@keyframes textBloom {
-  from { opacity: 0; transform: translateY(12px); }
-  to { opacity: 1; transform: translateY(0); }
+.daisy-surprise::before {
+  content:"";
+  position:absolute;
+  inset:-30%;
+  background:
+    radial-gradient(ellipse at 50% 50%,#fff8d7aa,transparent 45%),
+    radial-gradient(ellipse at 50% 100%,#d8c69a55,transparent 55%);
+  animation:lightCycle 12s ease-in-out infinite alternate;
 }
 
-@keyframes surpriseFade {
-  0%, 75% {
-    opacity: 1;
-  }
-  100% {
-    opacity: 0;
-  }
+@keyframes lightCycle {
+  from {transform:translateX(-5%) rotate(-5deg);opacity:.6}
+  to {transform:translateX(5%) rotate(5deg);opacity:1}
 }
+
+.bouquet-scene {
+  position:relative;
+  width:min(390px,94vw);
+  height:390px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  z-index:1;
+}
+
+.bouquet {
+  position:relative;
+  width:340px;
+  height:350px;
+  transform-origin:50% 85%;
+  animation:bouquetAppear 1.5s ease-out both;
+}
+
+@keyframes bouquetAppear {
+  from {opacity:0;transform:translateY(35px) scale(.75)}
+  to {opacity:1;transform:translateY(0) scale(1)}
+}
+
+/* Batang */
+
+.stem {
+  position:absolute;
+  width:4px;
+  height:170px;
+  background:linear-gradient(90deg,#526b42,#9aaf76,#536c43);
+  border-radius:100%;
+  left:50%;
+  top:115px;
+  transform-origin:top;
+  z-index:1;
+  animation:stemGrow 2s ease-out both;
+}
+
+@keyframes stemGrow {
+  from {height:0;opacity:0}
+  to {height:170px;opacity:1}
+}
+
+.stem.s1 {transform:rotate(-34deg);height:175px}
+.stem.s2 {transform:rotate(-20deg);height:190px}
+.stem.s3 {transform:rotate(-9deg);height:195px}
+.stem.s4 {transform:rotate(9deg);height:195px}
+.stem.s5 {transform:rotate(20deg);height:190px}
+.stem.s6 {transform:rotate(34deg);height:175px}
+.stem.s7 {transform:rotate(0deg);height:205px}
+
+/* Daun */
+
+.leaf {
+  position:absolute;
+  width:42px;
+  height:19px;
+  background:linear-gradient(135deg,#9db17a,#506e49);
+  border-radius:100% 0 100% 0;
+  z-index:2;
+  opacity:0;
+  animation:leafGrow 1.2s ease-out forwards;
+}
+
+.leaf.l1 {left:72px;top:225px;transform:rotate(18deg);animation-delay:1.1s}
+.leaf.l2 {left:215px;top:240px;transform:scaleX(-1) rotate(20deg);animation-delay:1.2s}
+.leaf.l3 {left:110px;top:270px;transform:rotate(5deg);animation-delay:1.4s}
+.leaf.l4 {left:190px;top:280px;transform:scaleX(-1) rotate(5deg);animation-delay:1.5s}
+.leaf.l5 {left:145px;top:210px;transform:rotate(20deg);animation-delay:1.3s}
+
+@keyframes leafGrow {
+  from {opacity:0;scale:.1}
+  to {opacity:1;scale:1}
+}
+
+/* Bunga */
+
+.flower-head {
+  position:absolute;
+  width:95px;
+  height:95px;
+  z-index:4;
+  opacity:0;
+  transform:scale(.05) rotate(-30deg);
+  animation:flowerOpen 2.1s cubic-bezier(.2,.8,.2,1) forwards;
+}
+
+.flower-head.center {
+  left:123px;
+  top:34px;
+  width:105px;
+  height:105px;
+  animation-delay:1.8s;
+}
+
+.flower-head.fleft {
+  left:45px;
+  top:70px;
+  animation-delay:1.3s;
+  transform:scale(.05) rotate(-25deg);
+}
+
+.flower-head.fright {
+  right:45px;
+  top:70px;
+  animation-delay:1.5s;
+}
+
+.flower-head.top-left {
+  left:85px;
+  top:0;
+  width:85px;
+  height:85px;
+  animation-delay:2.1s;
+}
+
+.flower-head.top-right {
+  right:85px;
+  top:0;
+  width:85px;
+  height:85px;
+  animation-delay:2.3s;
+}
+
+.flower-head.low-left {
+  left:70px;
+  top:125px;
+  width:80px;
+  height:80px;
+  animation-delay:2.5s;
+}
+
+.flower-head.low-right {
+  right:70px;
+  top:125px;
+  width:80px;
+  height:80px;
+  animation-delay:2.7s;
+}
+
+@keyframes flowerOpen {
+  0% {opacity:0;transform:scale(.05) rotate(-30deg)}
+  60% {opacity:1;transform:scale(1.13) rotate(8deg)}
+  100% {opacity:1;transform:scale(1) rotate(0deg)}
+}
+
+.flower-head .petals {
+  position:absolute;
+  inset:0;
+  transform-origin:center;
+  animation:petalTurn 12s ease-in-out infinite alternate;
+}
+
+@keyframes petalTurn {
+  from {transform:rotate(-5deg)}
+  to {transform:rotate(5deg)}
+}
+
+.petal {
+  position:absolute;
+  width:24%;
+  height:43%;
+  left:38%;
+  top:3%;
+  border-radius:50% 50% 42% 42%;
+  transform-origin:50% 110%;
+  background:linear-gradient(90deg,#fffdf0,#fff,#f3e8c5);
+  box-shadow:0 1px 3px #9d8c6233;
+}
+
+.petal:nth-child(1) {transform:rotate(0deg)}
+.petal:nth-child(2) {transform:rotate(36deg)}
+.petal:nth-child(3) {transform:rotate(72deg)}
+.petal:nth-child(4) {transform:rotate(108deg)}
+.petal:nth-child(5) {transform:rotate(144deg)}
+.petal:nth-child(6) {transform:rotate(180deg)}
+.petal:nth-child(7) {transform:rotate(216deg)}
+.petal:nth-child(8) {transform:rotate(252deg)}
+.petal:nth-child(9) {transform:rotate(288deg)}
+.petal:nth-child(10) {transform:rotate(324deg)}
+
+.flower-center {
+  position:absolute;
+  width:31%;
+  height:31%;
+  left:34.5%;
+  top:34.5%;
+  border-radius:50%;
+  background:
+    radial-gradient(circle at 35% 30%,#fff0a5,#e7b83f 55%,#b77c22);
+  border:2px solid #e8c45d;
+  box-shadow:0 0 12px #f5d47777;
+  z-index:2;
+}
+
+.flower-center::after {
+  content:"";
+  position:absolute;
+  inset:22%;
+  border-radius:50%;
+  background:radial-gradient(circle,#a56c21,#d59d35);
+  opacity:.5;
+}
+
+/* Pita satin */
+
+.ribbon {
+  position:absolute;
+  width:110px;
+  height:70px;
+  left:115px;
+  bottom:32px;
+  z-index:8;
+  animation:ribbonAppear 1.5s ease 3s both;
+}
+
+.ribbon::before,
+.ribbon::after {
+  content:"";
+  position:absolute;
+  width:52px;
+  height:39px;
+  top:0;
+  background:linear-gradient(145deg,#f4d7a0,#fff0cd 45%,#cba66e);
+  border:1px solid #d3b47b;
+  box-shadow:0 3px 8px #80643a22;
+}
+
+.ribbon::before {
+  left:0;
+  border-radius:8px 35px 8px 35px;
+  transform:rotate(14deg);
+}
+
+.ribbon::after {
+  right:0;
+  border-radius:35px 8px 35px 8px;
+  transform:rotate(-14deg);
+}
+
+.ribbon-knot {
+  position:absolute;
+  width:23px;
+  height:23px;
+  left:44px;
+  top:10px;
+  z-index:2;
+  background:radial-gradient(circle at 35% 30%,#fff0d2,#c9a36a);
+  border-radius:50%;
+}
+
+.ribbon-tail {
+  position:absolute;
+  top:26px;
+  width:25px;
+  height:46px;
+  background:linear-gradient(90deg,#c49b60,#f8e4bb,#d2af78);
+  z-index:-1;
+}
+
+.ribbon-tail.left {
+  left:27px;
+  transform:rotate(12deg);
+  clip-path:polygon(0 0,100% 0,80% 100%,50% 82%,15% 100%);
+}
+
+.ribbon-tail.right {
+  right:27px;
+  transform:rotate(-12deg);
+  clip-path:polygon(0 0,100% 0,85% 100%,50% 82%,20% 100%);
+}
+
+@keyframes ribbonAppear {
+  from {opacity:0;transform:translateY(15px) scale(.6)}
+  to {opacity:1;transform:translateY(0) scale(1)}
+}
+
+/* Cahaya dan partikel */
+
+.glow {
+  position:absolute;
+  width:260px;
+  height:260px;
+  border-radius:50%;
+  background:radial-gradient(circle,#ffe6a066,transparent 70%);
+  filter:blur(12px);
+  animation:glowPulse 3s ease-in-out infinite alternate;
+}
+
+@keyframes glowPulse {
+  from {transform:scale(.8);opacity:.45}
+  to {transform:scale(1.25);opacity:1}
+}
+
+.sparkle {
+  position:absolute;
+  color:#d8ae4b;
+  font-size:17px;
+  animation:sparkle 2.5s ease-in-out infinite;
+  opacity:0;
+}
+
+.sparkle:nth-child(1) {top:15%;left:18%;animation-delay:.2s}
+.sparkle:nth-child(2) {top:28%;right:15%;animation-delay:1s}
+.sparkle:nth-child(3) {bottom:24%;left:13%;animation-delay:1.5s}
+.sparkle:nth-child(4) {bottom:19%;right:17%;animation-delay:.7s}
+.sparkle:nth-child(5) {top:9%;right:34%;animation-delay:1.8s}
+
+@keyframes sparkle {
+  0%,100% {opacity:0;transform:scale(.4) rotate(0)}
+  50% {opacity:1;transform:scale(1.3) rotate(45deg)}
+}
+
+.surprise-caption {
+  position:relative;
+  z-index:3;
+  margin-top:-10px;
+  color:#8b7540;
+  font-family:'Playfair Display',serif;
+  font-size:20px;
+  opacity:0;
+  animation:captionAppear 1.5s ease 3.6s forwards;
+}
+
+.surprise-caption small {
+  display:block;
+  margin-top:8px;
+  font-family:'DM Sans',sans-serif;
+  font-size:11px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  color:#a9976e;
+}
+
+@keyframes captionAppear {
+  from {opacity:0;transform:translateY(12px)}
+  to {opacity:1;transform:translateY(0)}
+}
+
+/* PIN notification */
+
+#pin-message {
+  min-height:22px;
+  opacity:0;
+  transform:translateY(5px);
+  transition:opacity .35s ease,transform .35s ease;
+}
+
+#pin-message.show {
+  opacity:1;
+  transform:translateY(0);
+}
+
+#pin-message.success {color:#879b79}
 
 /* PREMIUM PIN KEYPAD */
+
 .pin-display {
-  width: 220px;
-  margin: 25px auto;
-  padding: 16px;
-  border: 1.5px solid #e8d9a9;
-  border-radius: 16px;
-  background: rgba(255,255,255,0.75);
-  color: #8b7540;
-  font-size: 30px;
-  font-weight: 600;
-  letter-spacing: 12px;
-  text-align: center;
-  box-shadow: 0 5px 18px rgba(139,117,64,0.08);
+  width:220px;
+  margin:25px auto;
+  padding:16px;
+  border:1.5px solid #e8d9a9;
+  border-radius:16px;
+  background:rgba(255,255,255,.75);
+  color:#8b7540;
+  font-size:30px;
+  font-weight:600;
+  letter-spacing:12px;
+  text-align:center;
+  box-shadow:0 5px 18px rgba(139,117,64,.08);
 }
 
 .pin-pad {
-  display: grid;
-  grid-template-columns: repeat(3, 68px);
-  gap: 13px;
-  justify-content: center;
-  margin: 25px auto;
+  display:grid;
+  grid-template-columns:repeat(3,68px);
+  gap:13px;
+  justify-content:center;
+  margin:25px auto;
 }
 
 .pin-pad button {
-  width: 68px;
-  height: 62px;
-  border: 1px solid #eadfbd;
-  border-radius: 18px;
-  background: #fffdf7;
-  color: #806b39;
-  font-size: 21px;
-  font-weight: 600;
-  cursor: pointer;
-  box-shadow: 0 4px 10px rgba(120,100,50,0.07);
-  transition: all 0.2s ease;
+  width:68px;
+  height:62px;
+  border:1px solid #eadfbd;
+  border-radius:18px;
+  background:#fffdf7;
+  color:#806b39;
+  font-size:21px;
+  font-weight:600;
+  box-shadow:0 4px 10px rgba(120,100,50,.07);
+  transition:all .2s ease;
 }
 
 .pin-pad button:hover {
-  background: #f8f0d9;
-  transform: translateY(-2px);
+  background:#f8f0d9;
+  transform:translateY(-2px);
 }
 
-.pin-pad button:active {
-  transform: scale(0.93);
+.pin-pad button:active {transform:scale(.93)}
+.pin-pad button:disabled {opacity:.5;cursor:default}
+
+@media(max-width:480px) {
+  .page {padding:55px 20px 45px}
+  .card {padding:23px 18px}
+  .bouquet-scene {transform:scale(.88)}
+  .surprise-caption {margin-top:-25px}
 }
 
-.pin-pad button:disabled {
-  opacity: 0.5;
-  cursor: default;
+@media(prefers-reduced-motion:reduce) {
+  .flower-head,.stem,.leaf,.bouquet,.ribbon {
+    animation-duration:.01ms !important;
+    animation-delay:0s !important;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <div class="progress" id="progress"></div>
 
+<!-- HALAMAN PIN -->
 
 <section class="page active" id="p0">
   <span class="decor d1">🌼</span>
@@ -252,120 +716,320 @@ p{line-height:1.85;font-size:15px}
     <p class="small" id="pin-message"></p>
 
     <button class="btn" onclick="toggleHint()">Hint?</button>
+
     <p class="small" id="pin-hint" style="display:none">
       It's someone else's special date. 😉
-       </p>
+    </p>
   </div>
 
- <div id="daisy-surprise" class="daisy-surprise" style="display:none">
-  <div class="flower-garden">
-    <span class="flower f1">🌼</span>
-    <span class="flower f2">🌸</span>
-    <span class="flower f3">🌼</span>
-    <span class="flower f4">🌷</span>
-    <span class="flower f5">🌼</span>
-    <span class="flower f6">🌸</span>
-    <span class="flower f7">🌼</span>
-    <span class="flower f8">🌷</span>
-    <span class="flower f9">🌸</span>
-    <span class="flower f10">🌼</span>
-<span class="flower f11">🌸</span>
-<span class="flower f12">🌼</span>
-<span class="flower f13">🌷</span>
-<span class="flower f14">🌼</span>
-<span class="flower f15">🌺</span>
-<span class="flower f16">🌼</span>
-<span class="flower f17">🌸</span>
-<span class="flower f18">🌼</span>
-<span class="flower f19">🌷</span>
-<span class="flower f20">🌼</span>
-<span class="flower f21">🌺</span>
+  <!-- ANIMASI BUKET DAISY -->
+
+  <div id="daisy-surprise" class="daisy-surprise">
+
+    <div class="glow"></div>
+
+    <span class="sparkle">✧</span>
+    <span class="sparkle">✦</span>
+    <span class="sparkle">✧</span>
+    <span class="sparkle">✦</span>
+    <span class="sparkle">✧</span>
+
+    <div class="bouquet-scene">
+      <div class="bouquet">
+
+        <!-- BATANG -->
+        <div class="stem s1"></div>
+        <div class="stem s2"></div>
+        <div class="stem s3"></div>
+        <div class="stem s4"></div>
+        <div class="stem s5"></div>
+        <div class="stem s6"></div>
+        <div class="stem s7"></div>
+
+        <!-- DAUN -->
+        <div class="leaf l1"></div>
+        <div class="leaf l2"></div>
+        <div class="leaf l3"></div>
+        <div class="leaf l4"></div>
+        <div class="leaf l5"></div>
+
+        <!-- BUNGA -->
+        <div class="flower-head top-left">
+          <div class="petals">
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+          </div>
+          <div class="flower-center"></div>
+        </div>
+
+        <div class="flower-head top-right">
+          <div class="petals">
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+          </div>
+          <div class="flower-center"></div>
+        </div>
+
+        <div class="flower-head fleft">
+          <div class="petals">
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+          </div>
+          <div class="flower-center"></div>
+        </div>
+
+        <div class="flower-head fright">
+          <div class="petals">
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+          </div>
+          <div class="flower-center"></div>
+        </div>
+
+        <div class="flower-head center">
+          <div class="petals">
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+          </div>
+          <div class="flower-center"></div>
+        </div>
+
+        <div class="flower-head low-left">
+          <div class="petals">
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+          </div>
+          <div class="flower-center"></div>
+        </div>
+
+        <div class="flower-head low-right">
+          <div class="petals">
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+            <i class="petal"></i><i class="petal"></i>
+          </div>
+          <div class="flower-center"></div>
+        </div>
+
+        <!-- PITA -->
+        <div class="ribbon">
+          <div class="ribbon-tail left"></div>
+          <div class="ribbon-tail right"></div>
+          <div class="ribbon-knot"></div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="surprise-caption">
+      A little bloom for you 🌼
+      <small>Made with a little sunshine</small>
+    </div>
+
   </div>
-  <p>A little bloom for you 🌼</p>
-</div>
 </section>
 
+<!-- HALAMAN AMPLOP -->
 
 <section class="page" id="p1">
   <div class="inner">
     <p class="eyebrow">A gift, just for you</p>
     <h2>Before anything else...</h2>
-    <p>Katanya ada hadiah kecil yang menunggu untuk dibuka.<br>Jadi, coba buka dulu, Ay. Jangan takut, bukan jumpscare kok. WKWK.</p>
-    <div class="envelope" id="env" onclick="openEnvelope()"><span>💌</span></div>
-    <p class="small" id="envtext">Sentuh amplopnya untuk membuka.</p>
-    <button class="btn" id="next1" style="display:none" onclick="go(2)">Lanjutkan →</button>
+    <p>
+      Katanya ada hadiah kecil yang menunggu untuk dibuka.<br>
+      Jadi, coba buka dulu, Ay. Jangan takut, bukan jumpscare kok. WKWK.
+    </p>
+
+    <div class="envelope" id="env" onclick="openEnvelope()">
+      <span>💌</span>
+    </div>
+
+    <p class="small" id="envtext">
+      Sentuh amplopnya untuk membuka.
+    </p>
+
+    <button class="btn" id="next1" style="display:none"
+      onclick="go(2)">Lanjutkan →</button>
   </div>
 </section>
 
+<!-- HALAMAN ULANG TAHUN -->
+
 <section class="page" id="p2">
-  <span class="decor d1">✿</span><span class="decor d2">🌼</span>
+  <span class="decor d1">✿</span>
+  <span class="decor d2">🌼</span>
+
   <div class="inner">
     <div class="daisy">🎂</div>
     <p class="eyebrow">A very special day</p>
     <h1>Happy<br>19th Birthday!</h1>
     <h2>Aisy Salma Nailah.</h2>
     <p>14 February</p>
+
     <div class="card">
       Semoga hari ini dipenuhi hal-hal baik, tawa yang panjang,
       makanan enak, dan tentu saja... makanan pedas kesukaan kamu. 🌶️
     </div>
+
     <button class="btn" onclick="go(3)">Ada lagi? →</button>
   </div>
 </section>
+
+<!-- HALAMAN FAKTA -->
 
 <section class="page" id="p3">
   <div class="inner">
     <p class="eyebrow">A few little things</p>
     <h2>Things that make you, you.</h2>
+
     <div class="card">
-      <div class="fact">🌼 <b>Daisy lover</b><br>Karena ternyata ada bunga yang punya tempat spesial.</div>
-      <div class="fact">😂 <b>The cheerful one</b><br>Semoga sisi ceria dan humorismu selalu terjaga.</div>
-      <div class="fact">🌶️ <b>Spicy food enthusiast</b><br>Semoga hidupmu pedasnya cuma dari makanan, bukan masalah.</div>
-      <div class="fact">✨ <b>One of a kind</b><br>Punya caramu sendiri untuk membuat suasana lebih hidup.</div>
+      <div class="fact">
+        🌼 <b>Daisy lover</b><br>
+        Karena ternyata ada bunga yang punya tempat spesial.
+      </div>
+
+      <div class="fact">
+        😂 <b>The cheerful one</b><br>
+        Semoga sisi ceria dan humorismu selalu terjaga.
+      </div>
+
+      <div class="fact">
+        🌶️ <b>Spicy food enthusiast</b><br>
+        Semoga hidupmu pedasnya cuma dari makanan, bukan masalah.
+      </div>
+
+      <div class="fact">
+        ✨ <b>One of a kind</b><br>
+        Punya caramu sendiri untuk membuat suasana lebih hidup.
+      </div>
     </div>
+
     <button class="btn" onclick="go(4)">Lihat ini →</button>
   </div>
 </section>
+
+<!-- HALAMAN FOTO -->
 
 <section class="page" id="p4">
   <div class="inner">
     <p class="eyebrow">A little memory</p>
     <h2>Captured moment.</h2>
-    <p>Katanya, foto itu menyimpan cerita. Yang satu ini sepertinya juga menyimpan sedikit komedi. haha.</p>
+
+    <p>
+      Katanya, foto itu menyimpan cerita.
+      Yang satu ini sepertinya juga menyimpan sedikit komedi. haha.
+    </p>
+
     <div class="polaroid">
-      <img src="aisy-photo.jpg" alt="Foto Aisy" onerror="this.alt='Foto Aisy akan ditambahkan di sini';this.style.background='#eee8dc'">
+      <img src="aisy-photo.jpg" alt="Foto Aisy"
+        onerror="this.alt='Foto Aisy akan ditambahkan di sini';this.style.background='#eee8dc'">
       <p>Certified iconic moment ✿</p>
     </div>
+
     <p class="small">cuma punya foto itu.</p>
+
     <button class="btn" onclick="go(5)">Pesan terakhir →</button>
   </div>
 </section>
+
+<!-- HALAMAN SURAT -->
 
 <section class="page" id="p5">
   <div class="inner">
     <div class="daisy">🌼</div>
     <p class="eyebrow">One last thing</p>
     <h2>A little wish for you.</h2>
+
     <div class="card letter">
       <p>Hey, Ay!</p>
       <p>Selamat bertambah usia yang ke-19.</p>
-      <p>Semoga di umur yang baru ini, kamu semakin banyak menemukan alasan untuk bahagia. Semoga segala hal yang sedang kamu perjuangkan perlahan menemukan jalannya.</p>
-      <p>Jangan kehilangan sisi ceria dan lucumu. Tetap jadi dirimu sendiri, tetap berani mencoba hal baru, dan jangan lupa menikmati hal-hal kecil yang sering terlewat.</p>
-      <p>Kalau suatu hari ada hari yang terasa berat, semoga selalu ada sesuatu yang bisa membuatmu tersenyum lagi.</p>
+
+      <p>
+        Semoga di umur yang baru ini, kamu semakin banyak menemukan
+        alasan untuk bahagia. Semoga segala hal yang sedang kamu
+        perjuangkan perlahan menemukan jalannya.
+      </p>
+
+      <p>
+        Jangan kehilangan sisi ceria dan lucumu. Tetap jadi dirimu
+        sendiri, tetap berani mencoba hal baru, dan jangan lupa
+        menikmati hal-hal kecil yang sering terlewat.
+      </p>
+
+      <p>
+        Kalau suatu hari ada hari yang terasa berat, semoga selalu
+        ada sesuatu yang bisa membuatmu tersenyum lagi.
+      </p>
+
       <p>And dont forget to drinking water enough. Itu juga penting.</p>
-      <p>Once again, happy birthday, Ay. I hope this year treats you kindly. 🌼</p>
+
+      <p>
+        Once again, happy birthday, Ay.
+        I hope this year treats you kindly. 🌼
+      </p>
     </div>
-    <p class="footer">A little something, made especially for you.</p>
-    <button class="btn light" onclick="go(1)">Lihat lagi ↺</button>
+
+    <p class="footer">
+      A little something, made especially for you.
+    </p>
+
+    <button class="btn light" onclick="go(0)">Kembali ke awal ↺</button>
   </div>
 </section>
 
 <script>
-let current=0;
-  
+let current = 0;
 let enteredPIN = "";
+let pinMessageTimer = null;
+let surpriseTimer = null;
+let alreadyUnlocked = false;
+
+function showPINMessage(text, success = false) {
+  const message = document.getElementById("pin-message");
+
+  clearTimeout(pinMessageTimer);
+
+  message.classList.remove("show", "success");
+  message.textContent = text;
+
+  if (success) {
+    message.classList.add("success");
+  }
+
+  requestAnimationFrame(() => {
+    message.classList.add("show");
+  });
+
+  if (!success) {
+    pinMessageTimer = setTimeout(() => {
+      message.classList.remove("show");
+    }, 2400);
+  }
+}
 
 function pinInput(value) {
+  if (alreadyUnlocked) return;
+
   if (value === "clear") {
     enteredPIN = enteredPIN.slice(0, -1);
   } else if (value === "enter") {
@@ -377,24 +1041,34 @@ function pinInput(value) {
 
   document.getElementById("pin-display").textContent =
     enteredPIN.padEnd(4, "_");
+
+  if (value !== "enter") {
+    document.getElementById("pin-message").classList.remove("show");
+    clearTimeout(pinMessageTimer);
+  }
 }
 
 function toggleHint() {
   const hint = document.getElementById("pin-hint");
+
   hint.style.display =
     hint.style.display === "none" ? "block" : "none";
 }
 
 function checkPIN() {
-  const message = document.getElementById("pin-message");
+  if (alreadyUnlocked) return;
 
   if (enteredPIN === "3128") {
+    alreadyUnlocked = true;
+
     document.querySelectorAll("#pin-pad button").forEach(button => {
       button.disabled = true;
     });
 
-    message.textContent =
-      "Correct! A little surprise for you... 🌼";
+    showPINMessage(
+      "Correct! A little surprise for you... 🌼",
+      true
+    );
 
     const music = document.getElementById("background-music");
 
@@ -407,63 +1081,74 @@ function checkPIN() {
     showDaisySurprise();
 
   } else {
-    message.textContent = "Not quite! Try again. 🤭";
+    showPINMessage("Not quite! Try again. 🤭");
+
     enteredPIN = "";
+
     document.getElementById("pin-display").textContent = "____";
   }
 }
 
 function showDaisySurprise() {
   const surprise = document.getElementById("daisy-surprise");
-  const flowers = document.querySelectorAll(".flower");
-
-  flowers.forEach((flower, index) => {
-    const angle =
-      (index / flowers.length) * Math.PI * 2 +
-      (Math.random() - 0.5) * 0.25;
-
-    const distance = 105 + Math.random() * 35;
-
-    const x = Math.cos(angle) * distance;
-    const y = Math.sin(angle) * distance * 0.8;
-
-    flower.style.left = `calc(50% + ${x}px)`;
-    flower.style.top = `calc(50% + ${y}px)`;
-    flower.style.animationDelay = `${Math.random() * 0.5}s, 1s`;
-  });
 
   surprise.style.display = "flex";
 
-  setTimeout(() => {
+  clearTimeout(surpriseTimer);
+
+  // Durasi animasi buket sebelum berpindah halaman.
+  surpriseTimer = setTimeout(() => {
     surprise.style.display = "none";
     go(1);
-  }, 3000);
+  }, 8500);
 }
 
+function go(n) {
+  document.getElementById("p" + current).classList.remove("active");
 
-function go(n){
-  document.getElementById('p'+current).classList.remove('active');
-  current=n;
-  document.getElementById('p'+current).classList.add('active');
-  document.getElementById('progress').style.width=(n/5*100)+'%';
-  window.scrollTo({top:0,behavior:'smooth'});
-  if(n===2) petals();
+  current = n;
+
+  document.getElementById("p" + current).classList.add("active");
+
+  document.getElementById("progress").style.width =
+    (n / 5 * 100) + "%";
+
+  window.scrollTo({top:0,behavior:"smooth"});
+
+  if (n === 2) petals();
 }
-function openEnvelope(){
-  document.getElementById('env').classList.add('open');
-  document.getElementById('envtext').textContent='Sebuah ucapan kecil khusus untukmu. 💛';
-  document.getElementById('next1').style.display='inline-block';
+
+function openEnvelope() {
+  document.getElementById("env").classList.add("open");
+
+  document.getElementById("envtext").textContent =
+    "Sebuah ucapan kecil khusus untukmu. 💛";
+
+  document.getElementById("next1").style.display =
+    "inline-block";
 }
-function petals(){
-  for(let i=0;i<12;i++){
-    let p=document.createElement('span');
-    p.className='daisy-fall';
-    p.textContent=['🌼','✿','🌸'][Math.floor(Math.random()*3)];
-    p.style.left=Math.random()*100+'vw';
-    p.style.animationDuration=(4+Math.random()*4)+'s';
-    p.style.fontSize=(14+Math.random()*15)+'px';
+
+function petals() {
+  for (let i = 0; i < 12; i++) {
+    let p = document.createElement("span");
+
+    p.className = "daisy-fall";
+
+    p.textContent = ["🌼","✿","🌸"][
+      Math.floor(Math.random() * 3)
+    ];
+
+    p.style.left = Math.random() * 100 + "vw";
+
+    p.style.animationDuration =
+      (4 + Math.random() * 4) + "s";
+
+    p.style.fontSize =
+      (14 + Math.random() * 15) + "px";
+
     document.body.appendChild(p);
-    setTimeout(()=>p.remove(),8500);
+
+    setTimeout(() => p.remove(), 8500);
   }
 }
 </script>
@@ -474,3 +1159,4 @@ function petals(){
 
 </body>
 </html>
+```
