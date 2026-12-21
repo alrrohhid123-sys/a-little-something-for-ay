@@ -136,16 +136,182 @@ p {line-height:1.85;font-size:15px}
   box-shadow:0 15px 45px #71634b12;
 }
 
-.envelope {
-  width:190px;
-  height:130px;
-  margin:35px auto;
-  position:relative;
-  background:#e9c96f;
-  border-radius:8px;
-  cursor:pointer;
-  box-shadow:0 12px 25px #6b5c321c;
+```css
+/* ENVELOPE 3D */
+
+.envelope-scene {
+  width: 100%;
+  height: 220px;
+  margin: 22px auto 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 1000px;
+  overflow: visible;
 }
+
+.envelope-new {
+  width: 190px;
+  height: 125px;
+  position: relative;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  animation: envelopeFloat 3s ease-in-out infinite;
+}
+
+.env-shadow {
+  position: absolute;
+  width: 170px;
+  height: 18px;
+  left: 10px;
+  bottom: -19px;
+  background: #5d4a2b25;
+  filter: blur(9px);
+  border-radius: 50%;
+}
+
+.env-back {
+  position: absolute;
+  inset: 0;
+  background: #e8c879;
+  border-radius: 7px;
+  box-shadow: 0 12px 28px #6b5c3225;
+}
+
+.env-letter {
+  position: absolute;
+  width: 158px;
+  height: 105px;
+  left: 16px;
+  bottom: 5px;
+  background: #fffdf5;
+  border-radius: 4px;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 1s ease, bottom 1s ease;
+}
+
+.letter-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  color: #a88743;
+  font-family: 'Playfair Display', serif;
+}
+
+.letter-content span {
+  font-size: 18px;
+}
+
+.letter-content small {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.letter-content strong {
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.env-front {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  background: linear-gradient(145deg, #f4dda0, #dfbd67);
+  clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%);
+  border-radius: 0 0 7px 7px;
+}
+
+.env-flap {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  background: linear-gradient(145deg, #f9e7b5, #d9b45d);
+  clip-path: polygon(0 0, 100% 0, 50% 58%);
+  transform-origin: top center;
+  transition: transform .85s ease;
+}
+
+.env-seal {
+  position: absolute;
+  z-index: 5;
+  left: 50%;
+  top: 53%;
+  transform: translate(-50%, -50%);
+  width: 27px;
+  height: 27px;
+  display: grid;
+  place-items: center;
+  color: #fff8e8;
+  background: #bd8b58;
+  border-radius: 50%;
+  font-size: 13px;
+  box-shadow: 0 2px 7px #78552b40;
+  transition: opacity .3s ease;
+}
+
+.env-sparkle {
+  position: absolute;
+  right: -17px;
+  top: -18px;
+  color: #d7ae56;
+  font-size: 22px;
+  animation: sparkle 2s ease-in-out infinite;
+}
+
+.env-sparkle.second {
+  right: auto;
+  left: -20px;
+  top: 25px;
+  animation-delay: .8s;
+}
+
+/* OPENING ANIMATION */
+
+.envelope-new.opened {
+  animation: none;
+}
+
+.envelope-new.opened .env-flap {
+  transform: rotateX(180deg);
+  z-index: 1;
+}
+
+.envelope-new.opened .env-seal {
+  opacity: 0;
+}
+
+.envelope-new.opened .env-letter {
+  bottom: 85px;
+  transform: translateY(-5px);
+  z-index: 6;
+}
+
+.envelope-new.opened .env-front {
+  z-index: 3;
+}
+
+@keyframes envelopeFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes sparkle {
+  0%, 100% { opacity: .35; transform: scale(.8) rotate(0); }
+  50% { opacity: 1; transform: scale(1.2) rotate(25deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .envelope-new,
+  .env-sparkle {
+    animation: none;
+  }
+}
+```
 
 .envelope:before {
   content:"";
@@ -1138,15 +1304,24 @@ function go(n) {
   if (n === 2) petals();
 }
 
+```javascript
 function openEnvelope() {
-  document.getElementById("env").classList.add("open");
+  const envelope = document.getElementById("env");
+  const envText = document.getElementById("envtext");
+  const nextButton = document.getElementById("next1");
 
-  document.getElementById("envtext").textContent =
+  if (envelope.classList.contains("opened")) return;
+
+  envelope.classList.add("opened");
+
+  envText.textContent =
     "Sebuah ucapan kecil khusus untukmu. 💛";
 
-  document.getElementById("next1").style.display =
-    "inline-block";
+  setTimeout(() => {
+    nextButton.style.display = "inline-block";
+  }, 1000);
 }
+```
 
 function petals() {
   for (let i = 0; i < 12; i++) {
