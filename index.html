@@ -849,6 +849,7 @@ p {line-height:1.85;font-size:15px}
   </div>
 </section>
 
+```html
 <!-- HALAMAN AMPLOP -->
 
 <section class="page" id="p1">
@@ -860,8 +861,27 @@ p {line-height:1.85;font-size:15px}
       Jadi, coba buka dulu, Ay. Jangan takut, bukan jumpscare kok. WKWK.
     </p>
 
-    <div class="envelope" id="env" onclick="openEnvelope()">
-      <span>💌</span>
+    <div class="envelope-scene">
+      <div class="envelope-new" id="env" onclick="openEnvelope()">
+        <div class="env-shadow"></div>
+        <div class="env-back"></div>
+
+        <div class="env-letter" id="env-letter">
+          <div class="letter-content">
+            <span>✿</span>
+            <small>A LITTLE SURPRISE</small>
+            <strong>For You</strong>
+            <span>🌼</span>
+          </div>
+        </div>
+
+        <div class="env-front"></div>
+        <div class="env-flap"></div>
+        <div class="env-seal">♥</div>
+
+        <div class="env-sparkle">✦</div>
+        <div class="env-sparkle second">✧</div>
+      </div>
     </div>
 
     <p class="small" id="envtext">
@@ -872,7 +892,7 @@ p {line-height:1.85;font-size:15px}
       onclick="go(2)">Lanjutkan →</button>
   </div>
 </section>
-
+```
 <!-- HALAMAN ULANG TAHUN -->
 
 <section class="page" id="p2">
